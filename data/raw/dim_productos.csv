@@ -1,0 +1,46 @@
+﻿id_producto,nombre_producto,categoria,marca,costo_unitario,precio_lista
+PROD-001,Laptop ProBook 14 i5 16GB,Laptops,HP,2680.0,3190.0
+PROD-002,Laptop IdeaPad Slim 5 Ryzen 7,Laptops,Lenovo,2850.0,3390.0
+PROD-003,"Laptop MacBook Air M3 13""",Laptops,Apple,4420.0,5199.0
+PROD-004,Laptop ThinkPad E14 i7 16GB,Laptops,Lenovo,3740.0,4450.0
+PROD-005,Laptop VivoBook 15 OLED i5,Laptops,Asus,2320.0,2790.0
+PROD-006,Laptop Pavilion Gaming RTX 4050,Laptops,HP,3980.0,4690.0
+PROD-007,Laptop Nitro V15 Gaming RTX 4060,Laptops,Acer,4250.0,4990.0
+PROD-008,Laptop Inspiron 15 i5 8GB,Laptops,Dell,2050.0,2450.0
+PROD-009,Laptop ZenBook 14 Ultralight,Laptops,Asus,4590.0,5390.0
+PROD-010,Smartphone Galaxy S24 256GB,Smartphones,Samsung,2890.0,3399.0
+PROD-011,Smartphone iPhone 15 128GB,Smartphones,Apple,3360.0,3949.0
+PROD-012,Smartphone Redmi Note 13 Pro,Smartphones,Xiaomi,1090.0,1299.0
+PROD-013,Smartphone Galaxy A55 5G,Smartphones,Samsung,1420.0,1699.0
+PROD-014,Smartphone iPhone 15 Pro 256GB,Smartphones,Apple,4390.0,5149.0
+PROD-015,Smartphone Poco X6 Pro 5G,Smartphones,Xiaomi,1290.0,1549.0
+PROD-016,Smartphone Moto Edge 50 Fusion,Smartphones,Motorola,1260.0,1499.0
+PROD-017,Smartphone Honor 200 Lite,Smartphones,Honor,990.0,1189.0
+PROD-018,Smartphone Galaxy A35 5G,Smartphones,Samsung,1110.0,1329.0
+PROD-019,Smartphone Pixel 8a 128GB,Smartphones,Google,2150.0,2549.0
+PROD-020,"Monitor UltraGear 27"" 144Hz IPS",Monitores,LG,760.0,1149.0
+PROD-021,"Monitor Odyssey G5 27"" Curvo",Monitores,Samsung,810.0,1229.0
+PROD-022,"Monitor Dell UltraSharp 24"" FHD",Monitores,Dell,690.0,1049.0
+PROD-023,"Monitor ProArt 27"" 4K Diseño",Monitores,Asus,1490.0,2190.0
+PROD-024,"Monitor Xiaomi A27i 27"" 100Hz",Monitores,Xiaomi,430.0,649.0
+PROD-025,"Monitor LG Ergo 32"" 4K UHD",Monitores,LG,1620.0,2390.0
+PROD-026,"Monitor HP M24f IPS 24""",Monitores,HP,410.0,619.0
+PROD-027,"Monitor Acer Nitro 24"" 165Hz",Monitores,Acer,540.0,819.0
+PROD-028,Audífonos WH-1000XM5 ANC,Audio,Sony,820.0,1399.0
+PROD-029,Audífonos AirPods Pro 2da Gen,Audio,Apple,670.0,1099.0
+PROD-030,Parlante JBL Flip 6 Bluetooth,Audio,JBL,250.0,449.0
+PROD-031,Audífonos Galaxy Buds2 Pro,Audio,Samsung,360.0,629.0
+PROD-032,Audífonos Tune 770NC Over-Ear,Audio,JBL,220.0,389.0
+PROD-033,Parlante SoundLink Flex,Audio,Bose,390.0,679.0
+PROD-034,Barra de Sonido S40T 2.1,Audio,Samsung,480.0,799.0
+PROD-035,Micrófono Yeti USB Podcast,Audio,Logitech,340.0,589.0
+PROD-036,Audífonos Redmi Buds 5 Pro,Audio,Xiaomi,145.0,259.0
+PROD-037,Mouse MX Master 3S Inalámbrico,Accesorios,Logitech,210.0,429.0
+PROD-038,Teclado Mecánico G Pro TKL,Accesorios,Logitech,240.0,479.0
+PROD-039,Cargador GaN 65W USB-C,Accesorios,Anker,68.0,149.0
+PROD-040,Hub USB-C 7 en 1 HDMI 4K,Accesorios,Ugreen,75.0,169.0
+PROD-041,SSD Externo T7 Shield 1TB,Accesorios,Samsung,225.0,419.0
+PROD-042,"Mochila Antirrobo Laptop 15.6""",Accesorios,Targus,85.0,189.0
+PROD-043,Mousepad Ergonómico XL,Accesorios,HyperX,42.0,99.0
+PROD-044,Webcam C920s Pro Full HD,Accesorios,Logitech,165.0,339.0
+PROD-045,Power Bank 20000mAh Carga Rápida,Accesorios,Anker,92.0,199.0

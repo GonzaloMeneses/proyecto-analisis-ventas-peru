@@ -1,0 +1,52 @@
+{
+  "proyecto": "AndesTech Perú - Análisis Omnicanal de Ventas",
+  "fecha_ejecucion_etl": "2026-12-19 15:42:25",
+  "moneda": "PEN (S/)",
+  "resumen_global": {
+    "registros_iniciales_ventas": 61500,
+    "registros_finales_ventas": 59700,
+    "duplicados_eliminados": 1500,
+    "fechas_corregidas": 600,
+    "ciudades_estandarizadas": 270,
+    "nulos_imputados_total": 1926,
+    "nulos_imputados_metodo_pago": 1791,
+    "nulos_imputados_ciudad": 135,
+    "registros_invalidos_descartados": 300,
+    "porcentaje_retencion_datos": 97.07,
+    "total_incidencias_resueltas": 4596
+  },
+  "detalle_por_tabla": {
+    "fact_ventas": {
+      "registros_iniciales": 61500,
+      "registros_finales": 59700,
+      "duplicados_eliminados": 1500,
+      "fechas_corregidas": 600,
+      "fechas_invalidas_descartadas": 0,
+      "nulos_imputados_metodo_pago": 1791,
+      "registros_invalidos_descartados": 300,
+      "detalle_invalidos": {
+        "cantidad_menor_igual_cero": 150,
+        "descuento_fuera_de_rango_0_90": 150,
+        "precio_menor_igual_cero": 0,
+        "integridad_referencial_huerfanos": 0
+      },
+      "porcentaje_retencion_datos": 97.07,
+      "criterio_nulos_metodo_pago": "Se imputaron los nulos como 'No Especificado' para conservar la exactitud de las ventas y márgenes totales, dejando trazabilidad para auditoría operativa.",
+      "criterio_registros_invalidos": "Se descartaron transacciones con cantidad <= 0 o descuentos < 0% o > 90% por corresponder a errores de captura/integración incompatibles con la política comercial."
+    },
+    "dim_clientes": {
+      "registros_iniciales": 4500,
+      "registros_finales": 4500,
+      "duplicados_eliminados": 0,
+      "nulos_imputados_ciudad": 135,
+      "ciudades_estandarizadas": 270,
+      "criterio_nulos_ciudad": "Se imputaron los valores nulos con 'No Especificado' para evitar sesgar la participación real de Lima o provincias y mantener integridad referencial."
+    },
+    "dim_productos": {
+      "registros_finales": 45
+    },
+    "dim_tiendas": {
+      "registros_finales": 6
+    }
+  }
+}

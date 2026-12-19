@@ -1,0 +1,257 @@
+AndesTech Peru - Resultados de las 10 consultas SQL
+Base de datos: andestech_peru.db | Generado: 2026-12-19 16:21:31
+
+CONSULTA 01: Evolucion mensual y crecimiento MoM (35 filas)
+------------------------------------------------------------------------------------------
+anio_mes  pedidos_completados  ventas_netas_soles  margen_bruto_soles  margen_pct  crecimiento_mom_pct         hito_estacional
+ 2024-01                 1032          1778901.01           238107.01       13.39                  NaN             Mes Regular
+ 2024-02                 1031          1931258.85           258227.85       13.37                 8.56             Mes Regular
+ 2024-03                 1256          2296153.49           298815.49       13.01                18.89             Mes Regular
+ 2024-04                 1109          2079766.52           264823.52       12.73                -9.42             Mes Regular
+ 2024-05                 1756          3233252.88           296123.88        9.16                55.46 Campaña Día de la Madre
+ 2024-06                 1190          2181630.99           305661.99       14.01               -32.53             Mes Regular
+ 2024-07                 1881          3357689.50           305760.50        9.11                53.91 Fiestas Patrias / Cyber
+ 2024-08                 1196          2206867.55           292438.55       13.25               -34.27             Mes Regular
+ 2024-09                 1130          2074336.95           272639.95       13.14                -6.01             Mes Regular
+ 2024-10                 1295          2449677.72           310405.72       12.67                18.09             Mes Regular
+ 2024-11                 2108          3604569.75           340282.75        9.44                47.14    Black Friday / Cyber
+ 2024-12                 2363          4286171.83           370587.83        8.65                18.91        Campaña Navideña
+ 2025-01                 1127          2098907.96           254386.96       12.12               -51.03             Mes Regular
+ 2025-02                 1095          2005870.35           283760.35       14.15                -4.43             Mes Regular
+ 2025-03                 1452          2658530.04           345112.04       12.98                32.54             Mes Regular
+ 2025-04                 1234          2237389.10           285222.10       12.75               -15.84             Mes Regular
+ 2025-05                 2019          3618276.03           356514.03        9.85                61.72 Campaña Día de la Madre
+ 2025-06                 1374          2522677.02           340331.02       13.49               -30.28             Mes Regular
+ 2025-07                 2167          3899523.01           339646.01        8.71                54.58 Fiestas Patrias / Cyber
+ 2025-08                 1385          2591319.80           323697.80       12.49               -33.55             Mes Regular
+ 2025-09                 1351          2542420.80           334173.80       13.14                -1.89             Mes Regular
+ 2025-10                 1498          2795385.52           360142.52       12.88                 9.95             Mes Regular
+ 2025-11                 2362          4094870.67           375230.67        9.16                46.49    Black Friday / Cyber
+ 2025-12                 2785          4937309.11           437823.11        8.87                20.57        Campaña Navideña
+ 2026-01                 1362          2529929.73           323007.73       12.77               -48.76             Mes Regular
+ 2026-02                 1234          2145487.29           276595.29       12.89               -15.20             Mes Regular
+ 2026-03                 1640          3172186.29           390735.29       12.32                47.85             Mes Regular
+ 2026-04                 1413          2511792.34           330600.34       13.16               -20.82             Mes Regular
+ 2026-05                 2302          4030024.27           371735.27        9.22                60.44 Campaña Día de la Madre
+ 2026-06                 1416          2478010.07           340624.07       13.75               -38.51             Mes Regular
+ 2026-07                 2355          4189867.89           393909.89        9.40                69.08 Fiestas Patrias / Cyber
+ 2026-08                 1462          2599456.98           347858.98       13.38               -37.96             Mes Regular
+ 2026-09                 1460          2662691.39           359501.39       13.50                 2.43             Mes Regular
+ 2026-10                 1654          3135129.52           400142.52       12.76                17.74             Mes Regular
+ 2026-11                 2588          4663372.41           410791.41        8.81                48.75    Black Friday / Cyber
+
+CONSULTA 02: Rentabilidad por categoria y canal (30 filas)
+------------------------------------------------------------------------------------------
+       canal_venta tipo_canal   categoria  pedidos_completados  clientes_unicos  pedidos_por_cliente  ventas_netas_soles  ticket_promedio_soles  margen_bruto_soles  margen_pct  descuento_promedio_pct  rank_utilidad_en_tipo
+    Web E-commerce    Digital Smartphones                 5311             2991                 1.78         12363463.34                2327.90           535383.34        4.33                   11.83                      5
+    Web E-commerce    Digital     Laptops                 2657             1959                 1.36         10068127.67                3789.28           446407.67        4.43                   11.54                      6
+Tienda Lima Centro     Físico Smartphones                 4068             2171                 1.87          9306534.02                2287.74           397624.02        4.27                   11.79                      5
+Tienda Lima Centro     Físico     Laptops                 2073             1446                 1.43          7923022.68                3822.01           346002.68        4.37                   11.86                      6
+         App Móvil    Digital     Laptops                 1607              517                 3.11          7919209.39                4927.95           767999.39        9.70                    6.66                      2
+         App Móvil    Digital Smartphones                 2239              575                 3.89          7758281.43                3465.07           718411.43        9.26                    6.87                      3
+   Tienda Lima Sur     Físico Smartphones                 2814             1783                 1.58          6473565.13                2300.49           271945.13        4.20                   11.72                     10
+   Tienda Lima Sur     Físico     Laptops                 1453             1133                 1.28          5460098.35                3757.81           244958.35        4.49                   11.73                     13
+   Tienda Arequipa     Físico Smartphones                 1836              910                 2.02          4277404.26                2329.74           205774.26        4.81                   11.44                     15
+   Tienda Trujillo     Físico Smartphones                 1630              781                 2.09          3840072.63                2355.87           191172.63        4.98                   11.14                     16
+   Tienda Arequipa     Físico     Laptops                  940              621                 1.51          3611854.97                3842.40           173084.97        4.79                   11.41                     17
+   Tienda Trujillo     Físico     Laptops                  796              529                 1.50          3004789.38                3774.86           139029.38        4.63                   11.73                     19
+    Web E-commerce    Digital       Audio                 2869             2072                 1.38          2702322.90                 941.90           969592.90       35.88                    8.90                      1
+Tienda Lima Centro     Físico       Audio                 2194             1493                 1.47          2071169.92                 944.02           744354.92       35.94                    8.99                      1
+    Web E-commerce    Digital   Monitores                 1590             1316                 1.21          1588873.56                 999.29           435143.56       27.39                    8.87                      7
+    Web E-commerce    Digital  Accesorios                 4466             2756                 1.62          1488368.38                 333.27           705879.38       47.43                    8.81                      4
+   Tienda Lima Sur     Físico       Audio                 1507             1144                 1.32          1425248.70                 945.75           518098.70       36.35                    8.44                      3
+Tienda Lima Centro     Físico   Monitores                 1161              973                 1.19          1180213.78                1016.55           324383.78       27.49                    8.69                      8
+Tienda Lima Centro     Físico  Accesorios                 3343             1966                 1.70          1136875.01                 340.08           537852.01       47.31                    8.92                      2
+         App Móvil    Digital   Monitores                  896              429                 2.09          1101905.89                1229.81           301105.89       27.33                    8.75                      9
+   Tienda Arequipa     Físico       Audio                  980              649                 1.51           944047.09                 963.31           334062.09       35.39                    9.43                      7
+   Tienda Lima Sur     Físico   Monitores                  903              772                 1.17           938720.70                1039.56           259400.70       27.63                    8.34                     11
+         App Móvil    Digital       Audio                  745              372                 2.00           917353.50                1231.35           330823.50       36.06                    8.60                      8
+   Tienda Trujillo     Físico       Audio                  932              585                 1.59           867022.94                 930.28           310042.94       35.76                    9.24                      9
+   Tienda Lima Sur     Físico  Accesorios                 2487             1600                 1.55           844122.20                 339.41           400818.20       47.48                    8.65                      4
+   Tienda Arequipa     Físico   Monitores                  548              436                 1.26           557895.43                1018.06           151145.43       27.09                    9.32                     18
+   Tienda Arequipa     Físico  Accesorios                 1573              868                 1.81           541491.50                 344.24           257391.50       47.53                    8.26                     12
+   Tienda Trujillo     Físico   Monitores                  470              355                 1.32           467703.76                 995.11           130873.76       27.98                    8.28                     20
+   Tienda Trujillo     Físico  Accesorios                 1385              746                 1.86           462378.86                 333.85           220886.86       47.77                    8.47                     14
+         App Móvil    Digital  Accesorios                  609              338                 1.80           358567.26                 588.78           165768.26       46.23                    8.43                     10
+
+CONSULTA 03: Impacto de tramos de descuento sobre el margen (20 filas)
+------------------------------------------------------------------------------------------
+  categoria       tramo_descuento  pedidos  ventas_netas_soles  descuento_otorgado_soles  margen_bruto_soles  margen_pct  pedidos_con_perdida  perdida_directa_soles
+ Accesorios 1) 0% (Sin descuento)     4875          1851548.09                      0.00           962757.09       52.00                    0                   0.00
+ Accesorios           2) 1% - 10%     4555          1607159.72                 134693.82           769773.72       47.90                    0                   0.00
+ Accesorios          3) 11% - 20%     3162          1016719.57                 196355.99           434356.57       42.72                    0                   0.00
+ Accesorios    4) > 20% (Crítico)     1271           356375.83                 132766.83           121708.83       34.15                    0                   0.00
+      Audio 1) 0% (Sin descuento)     3157          3401668.54                      0.00          1414023.54       41.57                    0                   0.00
+      Audio           2) 1% - 10%     3037          2976679.77                 246290.58          1092899.77       36.72                    0                   0.00
+      Audio          3) 11% - 20%     2123          1861484.94                 361627.30           562684.94       30.23                    0                   0.00
+      Audio    4) > 20% (Crítico)      910           687331.80                 254144.79           137366.80       19.99                    0                   0.00
+    Laptops 1) 0% (Sin descuento)     2860         12882437.09                      0.00          2028617.09       15.75                    0                   0.00
+    Laptops           2) 1% - 10%     2738         11339198.52                 937049.23           994978.52        8.77                    0                   0.00
+    Laptops          3) 11% - 20%     2184          8069012.76                1555137.64           -38947.24       -0.48                 1190             -155386.09
+    Laptops    4) > 20% (Crítico)     1744          5696454.07                2092355.25          -867165.93      -15.22                 1744             -867165.93
+  Monitores 1) 0% (Sin descuento)     1928          2223921.35                      0.00           751871.35       33.81                    0                   0.00
+  Monitores           2) 1% - 10%     1837          1939866.73                 159784.93           550276.73       28.37                    0                   0.00
+  Monitores          3) 11% - 20%     1293          1234894.27                 237728.45           259404.27       21.01                    0                   0.00
+  Monitores    4) > 20% (Crítico)      510           436630.77                 161381.46            40500.77        9.28                    3                 -29.72
+Smartphones 1) 0% (Sin descuento)     5242         14889462.64                      0.00          2301862.64       15.46                    0                   0.00
+Smartphones           2) 1% - 10%     5021         12963324.28                1071579.40          1103334.28        8.51                    0                   0.00
+Smartphones          3) 11% - 20%     4207          9636263.59                1859029.34           -77706.41       -0.81                 2317             -201782.00
+Smartphones    4) > 20% (Crítico)     3428          6530270.30                2390723.06         -1007179.70      -15.42                 3428            -1007179.70
+
+CONSULTA 04: Analisis de Pareto 80-20 de utilidad por producto (45 filas)
+------------------------------------------------------------------------------------------
+ ranking id_producto                  nombre_producto   categoria  ventas_netas_soles  utilidad_bruta_soles  utilidad_acumulada_soles  pct_utilidad_acumulada  pct_catalogo_acumulado          clasificacion_abc
+       1    PROD-029    Audífonos AirPods Pro 2da Gen       Audio          2824116.86             933376.86                 933376.86                    8.09                    2.22 Grupo A (Top 80% Utilidad)
+       2    PROD-028         Audífonos WH-1000XM5 ANC       Audio          2244798.25             804058.25                1737435.11                   15.06                    4.44 Grupo A (Top 80% Utilidad)
+       3    PROD-037   Mouse MX Master 3S Inalámbrico  Accesorios          1249671.41             578721.41                2316156.52                   20.08                    6.67 Grupo A (Top 80% Utilidad)
+       4    PROD-011       Smartphone iPhone 15 128GB Smartphones         11385951.07             563391.07                2879547.59                   24.96                    8.89 Grupo A (Top 80% Utilidad)
+       5    PROD-010      Smartphone Galaxy S24 256GB Smartphones         11141773.46             538363.46                3417911.05                   29.63                   11.11 Grupo A (Top 80% Utilidad)
+       6    PROD-002    Laptop IdeaPad Slim 5 Ryzen 7     Laptops          9055551.89             536901.89                3954812.94                   34.28                   13.33 Grupo A (Top 80% Utilidad)
+       7    PROD-030    Parlante JBL Flip 6 Bluetooth       Audio          1374894.76             536644.76                4491457.70                   38.94                   15.56 Grupo A (Top 80% Utilidad)
+       8    PROD-013         Smartphone Galaxy A55 5G Smartphones          6613906.89             421286.89                4912744.59                   42.59                   17.78 Grupo A (Top 80% Utilidad)
+       9    PROD-020  Monitor UltraGear 27" 144Hz IPS   Monitores          1500105.86             415585.86                5328330.45                   46.19                   20.00 Grupo A (Top 80% Utilidad)
+      10    PROD-003        Laptop MacBook Air M3 13"     Laptops          8509927.83             412487.83                5740818.28                   49.77                   22.22 Grupo A (Top 80% Utilidad)
+      11    PROD-001        Laptop ProBook 14 i5 16GB     Laptops          6226031.79             380951.79                6121770.07                   53.07                   24.44 Grupo A (Top 80% Utilidad)
+      12    PROD-021     Monitor Odyssey G5 27" Curvo   Monitores          1196786.66             334136.66                6455906.73                   55.97                   26.67 Grupo A (Top 80% Utilidad)
+      13    PROD-024    Monitor Xiaomi A27i 27" 100Hz   Monitores          1217234.57             329714.57                6785621.30                   58.82                   28.89 Grupo A (Top 80% Utilidad)
+      14    PROD-005       Laptop VivoBook 15 OLED i5     Laptops          4539637.82             324197.82                7109819.12                   61.63                   31.11 Grupo A (Top 80% Utilidad)
+      15    PROD-039           Cargador GaN 65W USB-C  Accesorios           646944.10             323740.10                7433559.22                   64.44                   33.33 Grupo A (Top 80% Utilidad)
+      16    PROD-041        SSD Externo T7 Shield 1TB  Accesorios           760882.37             312907.37                7746466.59                   67.15                   35.56 Grupo A (Top 80% Utilidad)
+      17    PROD-012     Smartphone Redmi Note 13 Pro Smartphones          5566769.15             309699.15                8056165.74                   69.84                   37.78 Grupo A (Top 80% Utilidad)
+      18    PROD-040         Hub USB-C 7 en 1 HDMI 4K  Accesorios           577689.97             296139.97                8352305.71                   72.41                   40.00 Grupo A (Top 80% Utilidad)
+      19    PROD-031       Audífonos Galaxy Buds2 Pro       Audio           778924.48             291484.48                8643790.19                   74.93                   42.22 Grupo A (Top 80% Utilidad)
+      20    PROD-032    Audífonos Tune 770NC Over-Ear       Audio           699140.08             263540.08                8907330.27                   77.22                   44.44 Grupo A (Top 80% Utilidad)
+      21    PROD-045 Power Bank 20000mAh Carga Rápida  Accesorios           510977.37             252549.37                9159879.64                   79.41                   46.67 Grupo A (Top 80% Utilidad)
+      22    PROD-022  Monitor Dell UltraSharp 24" FHD   Monitores           874352.36             245762.36                9405642.00                   81.54                   48.89    Grupo B (Siguiente 15%)
+      23    PROD-036       Audífonos Redmi Buds 5 Pro       Audio           603631.94             232721.94                9638363.94                   83.55                   51.11    Grupo B (Siguiente 15%)
+      24    PROD-038       Teclado Mecánico G Pro TKL  Accesorios           464063.50             209183.50                9847547.44                   85.37                   53.33    Grupo B (Siguiente 15%)
+      25    PROD-004      Laptop ThinkPad E14 i7 16GB     Laptops          3738719.16             193199.16               10040746.60                   87.04                   55.56    Grupo B (Siguiente 15%)
+      26    PROD-042   Mochila Antirrobo Laptop 15.6"  Accesorios           355581.77             180311.77               10221058.37                   88.61                   57.78    Grupo B (Siguiente 15%)
+      27    PROD-014   Smartphone iPhone 15 Pro 256GB Smartphones          3852040.02             164440.02               10385498.39                   90.03                   60.00    Grupo B (Siguiente 15%)
+      28    PROD-015        Smartphone Poco X6 Pro 5G Smartphones          2426547.09             148407.09               10533905.48                   91.32                   62.22    Grupo B (Siguiente 15%)
+      29    PROD-026          Monitor HP M24f IPS 24"   Monitores           350967.92              96767.92               10630673.40                   92.16                   64.44    Grupo B (Siguiente 15%)
+      30    PROD-006  Laptop Pavilion Gaming RTX 4050     Laptops          2422030.34              93730.34               10724403.74                   92.97                   66.67    Grupo B (Siguiente 15%)
+      31    PROD-008        Laptop Inspiron 15 i5 8GB     Laptops          1506222.43              89672.43               10814076.17                   93.75                   68.89    Grupo B (Siguiente 15%)
+      32    PROD-043           Mousepad Ergonómico XL  Accesorios           156978.17              84108.17               10898184.34                   94.48                   71.11    Grupo B (Siguiente 15%)
+      33    PROD-033          Parlante SoundLink Flex       Audio           226150.41              83020.41               10981204.75                   95.20                   73.33          Grupo C (Cola 5%)
+      34    PROD-027     Monitor Acer Nitro 24" 165Hz   Monitores           288308.87              80408.87               11061613.62                   95.89                   75.56          Grupo C (Cola 5%)
+      35    PROD-018         Smartphone Galaxy A35 5G Smartphones          1177089.89              72639.89               11134253.51                   96.52                   77.78          Grupo C (Cola 5%)
+      36    PROD-007 Laptop Nitro V15 Gaming RTX 4060     Laptops          1532451.37              70451.37               11204704.88                   97.13                   80.00          Grupo C (Cola 5%)
+      37    PROD-023     Monitor ProArt 27" 4K Diseño   Monitores           245989.85              61229.85               11265934.73                   97.66                   82.22          Grupo C (Cola 5%)
+      38    PROD-016   Smartphone Moto Edge 50 Fusion Smartphones          1121798.78              58358.78               11324293.51                   98.17                   84.44          Grupo C (Cola 5%)
+      39    PROD-044         Webcam C920s Pro Full HD  Accesorios           109014.55              50934.55               11375228.06                   98.61                   86.67          Grupo C (Cola 5%)
+      40    PROD-025       Monitor LG Ergo 32" 4K UHD   Monitores           161567.03              38447.03               11413675.09                   98.94                   88.89          Grupo C (Cola 5%)
+      41    PROD-034         Barra de Sonido S40T 2.1       Audio           103726.40              35566.40               11449241.49                   99.25                   91.11          Grupo C (Cola 5%)
+      42    PROD-017        Smartphone Honor 200 Lite Smartphones           500163.29              31893.29               11481134.78                   99.53                   93.33          Grupo C (Cola 5%)
+      43    PROD-035       Micrófono Yeti USB Podcast       Audio            71781.87              26561.87               11507696.65                   99.76                   95.56          Grupo C (Cola 5%)
+      44    PROD-009     Laptop ZenBook 14 Ultralight     Laptops           456529.81              15889.81               11523586.46                   99.90                   97.78          Grupo C (Cola 5%)
+      45    PROD-019        Smartphone Pixel 8a 128GB Smartphones           233281.17              11831.17               11535417.63                  100.00                  100.00          Grupo C (Cola 5%)
+
+CONSULTA 05: Top 10 productos mas rentables y Top 5 con mayor perdida por descuentos (15 filas)
+------------------------------------------------------------------------------------------
+                     grupo_ranking  posicion id_producto                 nombre_producto   categoria  pedidos_totales  ventas_netas_soles  utilidad_total_soles  margen_pct  pedidos_en_perdida  perdida_por_descuentos_soles
+Top 5 Mayor Pérdida por Descuentos         1    PROD-011      Smartphone iPhone 15 128GB Smartphones             2692         11385951.07             563391.07        4.95                 871                    -324312.59
+Top 5 Mayor Pérdida por Descuentos         2    PROD-010     Smartphone Galaxy S24 256GB Smartphones             3097         11141773.46             538363.46        4.83                1039                    -323713.32
+Top 5 Mayor Pérdida por Descuentos         3    PROD-002   Laptop IdeaPad Slim 5 Ryzen 7     Laptops             2472          9055551.89             536901.89        5.93                 750                    -240939.40
+Top 5 Mayor Pérdida por Descuentos         4    PROD-003       Laptop MacBook Air M3 13"     Laptops             1518          8509927.83             412487.83        4.85                 471                    -239657.16
+Top 5 Mayor Pérdida por Descuentos         5    PROD-013        Smartphone Galaxy A55 5G Smartphones             3693          6613906.89             421286.89        6.37                1110                    -158163.88
+              Top 10 Más Rentables         1    PROD-029   Audífonos AirPods Pro 2da Gen       Audio             1780          2824116.86             933376.86       33.05                   0                          0.00
+              Top 10 Más Rentables         2    PROD-028        Audífonos WH-1000XM5 ANC       Audio             1132          2244798.25             804058.25       35.82                   0                          0.00
+              Top 10 Más Rentables         3    PROD-037  Mouse MX Master 3S Inalámbrico  Accesorios             1971          1249671.41             578721.41       46.31                   0                          0.00
+              Top 10 Más Rentables         4    PROD-011      Smartphone iPhone 15 128GB Smartphones             2692         11385951.07             563391.07        4.95                 871                    -324312.59
+              Top 10 Más Rentables         5    PROD-010     Smartphone Galaxy S24 256GB Smartphones             3097         11141773.46             538363.46        4.83                1039                    -323713.32
+              Top 10 Más Rentables         6    PROD-002   Laptop IdeaPad Slim 5 Ryzen 7     Laptops             2472          9055551.89             536901.89        5.93                 750                    -240939.40
+              Top 10 Más Rentables         7    PROD-030   Parlante JBL Flip 6 Bluetooth       Audio             2130          1374894.76             536644.76       39.03                   0                          0.00
+              Top 10 Más Rentables         8    PROD-013        Smartphone Galaxy A55 5G Smartphones             3693          6613906.89             421286.89        6.37                1110                    -158163.88
+              Top 10 Más Rentables         9    PROD-020 Monitor UltraGear 27" 144Hz IPS   Monitores             1181          1500105.86             415585.86       27.70                   0                          0.00
+              Top 10 Más Rentables        10    PROD-003       Laptop MacBook Air M3 13"     Laptops             1518          8509927.83             412487.83        4.85                 471                    -239657.16
+
+CONSULTA 06: Desempeno por ciudad y tasa de cancelacion o devolucion (7 filas)
+------------------------------------------------------------------------------------------
+         ciudad   region_logistica  pedidos_totales  pedidos_completados  pedidos_fallidos  tasa_cancel_dev_pct  ventas_netas_soles  ticket_promedio_soles  margen_pct
+           Lima Lima Metropolitana            36098                34669              1429                 3.96         62141883.53                1792.43       11.30
+       Arequipa          Provincia             8416                 7745               671                 7.97         14072880.69                1817.03       11.19
+       Trujillo          Provincia             6938                 6440               498                 7.18         11563418.95                1795.56       11.67
+          Cusco          Provincia             2454                 2095               359                14.63          4118457.01                1965.85       11.48
+          Piura          Provincia             2214                 1905               309                13.96          3666924.98                1924.90       11.86
+No Especificado           Sin Dato             1786                 1669               117                 6.55          3061681.86                1834.44       10.86
+       Chiclayo          Provincia             1794                 1559               235                13.10          2975457.61                1908.57       11.67
+
+CONSULTA 07: Segmentacion RFM de clientes (5 filas)
+------------------------------------------------------------------------------------------
+segmento_rfm  cantidad_clientes  pct_clientes  recencia_prom_dias  frecuencia_prom  valor_monetario_prom_soles  ventas_totales_segmento_soles  pct_ingresos
+   Campeones                845         18.84                12.1            19.46                    40164.21                    33938759.61         33.40
+      Leales               1113         24.82                30.0            14.83                    25264.91                    28119842.17         27.68
+   En Riesgo                749         16.70               104.8            13.28                    23353.11                    17491480.12         17.22
+    Perdidos               1344         29.97               253.5             7.17                    12067.54                    16218771.60         15.96
+ Potenciales                433          9.66                12.6             8.19                    13468.48                     5831851.13          5.74
+
+CONSULTA 08: Tasa de recompra y retencion de clientes por anio (3 filas)
+------------------------------------------------------------------------------------------
+ anio  clientes_activos  clientes_recompra_mismo_anio  tasa_recompra_anual_pct  clientes_retenidos_anio_anterior  tasa_retencion_yoy_pct
+ 2024              4280                          3752                    87.66                                 0                     NaN
+ 2025              4261                          3852                    90.40                              4073                   95.16
+ 2026              4129                          3747                    90.75                              4018                   94.30
+
+CONSULTA 09: Pedidos cancelados y devueltos por canal y metodo de pago (20 filas)
+------------------------------------------------------------------------------------------
+       canal_venta            metodo_pago zona_entrega  pedidos_totales  cancelados  devueltos  tasa_falla_pct  dinero_perdido_soles
+    Web E-commerce    Pago Contra Entrega    Provincia             1796         519        239           42.20            1284427.17
+    Web E-commerce    Pago Contra Entrega         Lima             2185         290        127           19.08             671150.74
+    Web E-commerce     Tarjeta de Crédito    Provincia             2327         146         83            9.84             400376.13
+    Web E-commerce            Yape / Plin    Provincia             1854         132         86           11.76             356487.99
+         App Móvil     Tarjeta de Crédito    Provincia             1155          86         42           11.08             321869.68
+    Web E-commerce      Tarjeta de Débito    Provincia             1625         121         56           10.89             318599.35
+         App Móvil            Yape / Plin    Provincia              813          54         46           12.30             262769.37
+Tienda Lima Centro     Tarjeta de Crédito         Lima             4357          51         61            2.57             210975.26
+         App Móvil      Tarjeta de Débito    Provincia              632          43         17            9.49             173718.51
+    Web E-commerce     Tarjeta de Crédito         Lima             2790          70         38            3.87             157119.90
+         App Móvil     Tarjeta de Crédito         Lima             1353          35         14            3.62             157113.98
+   Tienda Lima Sur     Tarjeta de Crédito         Lima             3195          36         43            2.47             142822.62
+    Web E-commerce            Yape / Plin         Lima             2091          46         31            3.68             136884.65
+Tienda Lima Centro      Tarjeta de Débito         Lima             3561          39         49            2.47             130539.63
+Tienda Lima Centro            Yape / Plin         Lima             3050          39         45            2.75             124688.33
+   Tienda Lima Sur            Yape / Plin         Lima             2218          28         36            2.89             107919.59
+    Web E-commerce Transferencia Bancaria    Provincia              639          41         26           10.49              99907.73
+    Web E-commerce      Tarjeta de Débito         Lima             1976          35         25            3.04              99059.78
+         App Móvil            Yape / Plin         Lima             1000          21         14            3.50              97623.07
+    Web E-commerce        No Especificado    Provincia              245          31         17           19.59              91386.83
+
+CONSULTA 10: Resumen anual comparativo (2024 vs 2025 vs 2026) (3 filas)
+------------------------------------------------------------------------------------------
+ anio  meses_con_datos  pedidos_totales  pedidos_completados  clientes_unicos  ventas_netas_soles  crecimiento_ventas_yoy_pct  venta_promedio_mensual_soles  margen_bruto_soles  margen_pct  ticket_promedio_soles  tasa_cancel_dev_pct  ventas_perdidas_cancel_dev_soles
+ 2024               12            18452                17347             4280         31480277.04                         NaN                    2623356.42          3553875.04       11.29                1814.74                 5.99                        1958345.76
+ 2025               12            21166                19849             4261         36002479.41                       14.37                    3000206.62          4036040.41       11.21                1813.82                 6.22                        2440241.07
+ 2026               11            20082                18886             4129         34117948.18                       -5.23                    3101631.65          3945502.18       11.56                1806.52                 5.96                        2119062.64
+
+ANEXO: Comparativa consolidada por canal de venta
+------------------------------------------------------------------------------------------
+       canal_venta tipo_canal  pedidos_completados  participacion_pedidos_pct  clientes_unicos  pedidos_por_cliente  ventas_netas_soles  ticket_promedio_soles  margen_bruto_soles  margen_pct
+         App Móvil    Digital                 6096                      10.87              962                 6.34         18055317.47                2961.83          2284108.47       12.65
+   Tienda Arequipa     Físico                 5877                      10.48             1498                 3.92          9932693.25                1690.10          1121458.25       11.29
+Tienda Lima Centro     Físico                12839                      22.89             2916                 4.40         21617815.41                1683.76          2350217.41       10.87
+    Web E-commerce    Digital                16893                      30.12             4271                 3.96         28211155.85                1669.99          3092406.85       10.96
+   Tienda Trujillo     Físico                 5213                       9.30             1335                 3.90          8641967.57                1657.77           992005.57       11.48
+   Tienda Lima Sur     Físico                 9164                      16.34             2749                 3.33         15141755.08                1652.31          1695221.08       11.20
+
+ANEXO: Cancelacion y devolucion por metodo de pago y zona
+------------------------------------------------------------------------------------------
+           metodo_pago            zona  pedidos_totales  fallidos  tasa_falla_pct  dinero_perdido_soles
+   Pago Contra Entrega       Provincia             1868       780           41.76            1364508.80
+   Pago Contra Entrega No Especificado              119        40           33.61              51324.07
+   Pago Contra Entrega            Lima             2278       438           19.23             726907.85
+       No Especificado       Provincia              647        63            9.74             118341.92
+Transferencia Bancaria       Provincia             1359        93            6.84             148111.78
+           Yape / Plin       Provincia             5295       362            6.84             686602.87
+    Tarjeta de Crédito       Provincia             7191       459            6.38             874693.05
+     Tarjeta de Débito       Provincia             5456       315            5.77             642536.74
+           Yape / Plin No Especificado              447        25            5.59              46496.51
+Transferencia Bancaria No Especificado              116         6            5.17              11386.64
+    Tarjeta de Crédito No Especificado              614        27            4.40              52544.05
+       No Especificado No Especificado               48         2            4.17               2360.19
+       No Especificado            Lima             1096        44            4.01              72680.45
+     Tarjeta de Débito No Especificado              442        17            3.85              19745.42
+Transferencia Bancaria            Lima             2230        69            3.09             131094.03
+           Yape / Plin            Lima             8776       269            3.07             479823.01
+    Tarjeta de Crédito            Lima            12393       360            2.90             682596.87
+     Tarjeta de Débito            Lima             9325       249            2.67             405895.22

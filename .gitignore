@@ -1,0 +1,26 @@
+# Entornos virtuales y cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Archivos de sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Bases de datos temporales o respaldos
+*.db-journal
+*.sqlite3-journal
+*.tmp
+
+# Logs y secretos locales de Streamlit
+.streamlit/secrets.toml
+*.log
+
+# Notas privadas de preparacion y portafolio (no subir a GitHub)
+guia_entrevista.md
+texto_linkedin.md
